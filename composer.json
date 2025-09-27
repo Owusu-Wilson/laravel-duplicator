@@ -1,0 +1,34 @@
+{
+    "name": "owusuwilson/laravel-duplicator",
+    "description": "A laravel app migration package.",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Owusuwilson\\LaravelDuplicator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Owusu Wilson",
+            "email": "owusuwilson980@gmail.com"
+        }
+    ],
+   "require": {
+    "php": "^8.1",
+    "laravel/framework": "^10.0|^11.0",  
+    "illuminate/support": "^10.0|^11.0",
+    "symfony/process": "^6.0|^7.0"
+},
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "OwusuWilson\\LaravelDuplicator\\LaravelDuplicatorServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
